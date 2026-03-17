@@ -1,0 +1,5 @@
+C001,John Doe,john@email.com,0123456789,password123,CUSTOMER
+C002,Jonas jr.,jonas@gmail.com,9845763442,123456,CUSTOMER
+C003,Martha Bayas,martha@gmail.com,010140113,123456,CUSTOMER
+C004,Krishna lal,krishna@gmail.com,12345554477,123456,CUSTOMER
+C005,Hari bahardu,hari@gmail.com,1245789,123456,CUSTOMER

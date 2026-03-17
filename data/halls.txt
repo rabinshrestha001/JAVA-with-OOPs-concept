@@ -1,0 +1,7 @@
+H001,Auditorium,1000,300.0,true
+H002,Banquet Hall,300,100.0,true
+H003,Meeting Room,30,50.0,true
+H004,Meeting Room,30,50.0,true
+H005,Banquet Hall,300,100.0,true
+H006,Meeting Room,30,50.0,true
+H007,Auditorium,1000,300.0,true

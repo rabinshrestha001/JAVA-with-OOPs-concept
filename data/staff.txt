@@ -1,0 +1,5 @@
+S001,Alice Scheduler,alice@hallsymphony.com,0112345678,pass123,SCHEDULER
+A001,Bob Admin,bob@hallsymphony.com,0198765432,admin123,ADMINISTRATOR
+M001,Carol Manager,carol@hallsymphony.com,0167891234,mgr123,MANAGER
+S002,Ritik Shrestha,ritik@gmail.com,12345879,123456,SCHEDULER
+S003,KP Oli,oli@gmail.com,12547863,123456,SCHEDULER
